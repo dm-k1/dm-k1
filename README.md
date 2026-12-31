@@ -4,7 +4,8 @@ I'm a Research Master's student in Psychology at the University of Amsterdam. I'
 
 **flatcor: what a default prior should keep flat**
 
-- [flatcor-project](https://github.com/dm-k1/flatcor-project): the project overview. When a default Bayes factor tests one regression coefficient, can the answer depend on how many other predictors are in the model?
+When a default Bayes factor tests one regression coefficient, can the answer depend on how many other predictors are in the model?
+
 - [flatcor](https://github.com/dm-k1/flatcor): R package for objective Bayes factors and estimation in linear regression, with four default priors
 - [flatcor-simulation-studies](https://github.com/dm-k1/flatcor-simulation-studies): the validation, six simulation studies of whether each prior works, set up to run with SimScheduler until every result is precise enough
 
